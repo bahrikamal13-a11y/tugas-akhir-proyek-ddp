@@ -1,0 +1,2 @@
+streamlit
+Streamlit, version 1.68.0
