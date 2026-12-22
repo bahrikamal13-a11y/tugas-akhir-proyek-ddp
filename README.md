@@ -39,7 +39,7 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-Aplikasi akan terbuka otomatis di browser, biasanya di `http://localhost:8501`.
+Aplikasi akan terbuka otomatis di browser, `https://tugas-akhir-proyek-ddp-xtxnwhaevlwaatrrkpqy85.streamlit.app/`.
 
 ### Akun Demo
 
